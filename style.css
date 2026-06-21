@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    background:white;
+    width:100%;
+    max-width:700px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align:center;
+    color:#0f172a;
+}
+
+.subtitle{
+    text-align:center;
+    margin-top:10px;
+    color:gray;
+}
+
+.input-section{
+    margin-top:25px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.input-section button{
+    background:#2563eb;
+    color:white;
+}
+
+.input-section button:hover{
+    background:#1d4ed8;
+}
+
+.participants{
+    margin-top:25px;
+}
+
+.participants h2{
+    margin-bottom:10px;
+}
+
+#participantList{
+    list-style:none;
+}
+
+#participantList li{
+    background:#f1f5f9;
+    padding:10px;
+    margin-bottom:8px;
+    border-radius:8px;
+}
+
+.actions{
+    margin-top:20px;
+    display:flex;
+    gap:10px;
+}
+
+.calculate-btn{
+    background:#16a34a;
+    color:white;
+    flex:1;
+}
+
+.calculate-btn:hover{
+    background:#15803d;
+}
+
+.reset-btn{
+    background:#dc2626;
+    color:white;
+    flex:1;
+}
+
+.reset-btn:hover{
+    background:#b91c1c;
+}
+
+#result{
+    margin-top:25px;
+}
+
+.result-card{
+    background:#f8fafc;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.owe{
+    color:#dc2626;
+    font-weight:bold;
+}
+
+.get{
+    color:#16a34a;
+    font-weight:bold;
+}
+
+.settled{
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.developer{
+    margin-top:25px;
+    text-align:center;
+}
+
+.hero-btn{
+    margin-top:10px;
+    background:#7c3aed;
+    color:white;
+}
+
+.hero-btn:hover{
+    background:#6d28d9;
+}
+
+@media(max-width:600px){
+    .actions{
+        flex-direction:column;
+    }
+}

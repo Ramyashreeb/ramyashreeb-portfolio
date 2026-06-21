@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Expense Splitter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💰 Student Expense Splitter</h1>
+    <p class="subtitle">
+        Easily split expenses among friends and see who owes money.
+    </p>
+
+    <div class="input-section">
+        <input type="text" id="name" placeholder="Enter Name">
+
+        <input type="number" id="amount" placeholder="Amount Paid">
+
+        <button onclick="addPerson()">Add Person</button>
+    </div>
+
+    <div class="participants">
+        <h2>Participants</h2>
+        <ul id="participantList"></ul>
+    </div>
+
+    <div class="actions">
+        <button class="calculate-btn" onclick="calculateSplit()">
+            Calculate Split
+        </button>
+
+        <button class="reset-btn" onclick="resetAll()">
+            Reset
+        </button>
+    </div>
+
+    <div id="result"></div>
+
+    <hr>
+
+    <div class="developer">
+        <h3>Developer Information</h3>
+
+        <p><strong>Name:</strong> Ramyashree B</p>
+
+        <p><strong>Email:</strong> ramyashreeramyashree827@gmail.com</p>
+
+        <a href="https://digitalheroesco.com" target="_blank">
+            <button class="hero-btn">
+                Built for Digital Heroes
+            </button>
+        </a>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
